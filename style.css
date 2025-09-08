@@ -180,6 +180,84 @@ body {
     }
 }
 
+/* Page transitions */
+body {
+    opacity: 0;
+    transition: opacity 0.3s ease-in-out;
+}
+
+body.fade-in {
+    opacity: 1;
+}
+
+body.fade-out {
+    opacity: 0;
+}
+
+/* Quarter page styles */
+.page-header {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    margin-bottom: 25px;
+    padding-bottom: 15px;
+    border-bottom: 2px solid #eee;
+}
+
+.back-btn {
+    padding: 8px 15px;
+    background: #C9C9D3;
+    border: none;
+    border-radius: 15px;
+    font-size: 14px;
+    font-weight: bold;
+    color: #333;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.back-btn:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+    filter: brightness(1.1);
+}
+
+.page-title {
+    font-size: 28px;
+    font-weight: bold;
+    color: #496E88;
+    margin: 0;
+}
+
+.quarter-content h2 {
+    color: #333;
+    margin-bottom: 15px;
+    font-size: 20px;
+}
+
+.quarter-content h3 {
+    color: #496E88;
+    margin-bottom: 10px;
+    font-size: 16px;
+}
+
+.content-section {
+    margin-bottom: 20px;
+    padding: 15px;
+    background: #f9f9f9;
+    border-radius: 10px;
+    border-left: 4px solid #496E88;
+}
+
+.content-section ul {
+    margin-left: 20px;
+}
+
+.content-section li {
+    margin-bottom: 5px;
+    color: #555;
+}
+
 /* Mobile responsiveness */
 @media (max-width: 480px) {
     .character-section {

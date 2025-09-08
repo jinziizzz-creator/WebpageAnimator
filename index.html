@@ -17,7 +17,7 @@
                 <div class="info-section">
                     <h2 class="greeting">welcome 2 the page of..</h2>
                     <h1 class="name">GROUP 4!!</h1>
-                    <p class="description">take a look of all our outputs here </p>
+                    <p class="description">take a look of all our outputs here ✮</p>
                 </div>
             </div>
             
@@ -29,5 +29,24 @@
             </div>
         </div>
     </div>
+
+    <script>
+        function navigateToQuarter(quarter) {
+            document.body.classList.add('fade-out');
+            setTimeout(() => {
+                window.location.href = `quarter${quarter}.html`;
+            }, 300);
+        }
+
+        // Add event listeners to buttons
+        document.addEventListener('DOMContentLoaded', function() {
+            document.body.classList.add('fade-in');
+            
+            document.querySelector('.btn-1').addEventListener('click', () => navigateToQuarter(1));
+            document.querySelector('.btn-2').addEventListener('click', () => navigateToQuarter(2));
+            document.querySelector('.btn-3').addEventListener('click', () => navigateToQuarter(3));
+            document.querySelector('.btn-4').addEventListener('click', () => navigateToQuarter(4));
+        });
+    </script>
 </body>
 </html>
