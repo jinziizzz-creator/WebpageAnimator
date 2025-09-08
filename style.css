@@ -44,8 +44,8 @@ body {
 .picture-placeholder {
     width: 120px;
     height: 120px;
-    background: linear-gradient(45deg, #ffb6c1, #ffc0cb);
-    border-radius: 50%;
+    background: #C9C9D3;
+    border-radius: 15px;
     border: 3px solid #333;
     display: flex;
     align-items: center;
@@ -121,25 +121,25 @@ body {
 }
 
 .btn-1 {
-    background: #ffb6c1;
+    background: #C9C9D3;
     color: #333;
     animation-delay: 0.1s;
 }
 
 .btn-2 {
-    background: #ffc0cb;
+    background: #C9C9D3;
     color: #333;
     animation-delay: 0.2s;
 }
 
 .btn-3 {
-    background: #ffb6c1;
+    background: #C9C9D3;
     color: #333;
     animation-delay: 0.3s;
 }
 
 .btn-4 {
-    background: #ffc0cb;
+    background: #C9C9D3;
     color: #333;
     animation-delay: 0.4s;
 }
