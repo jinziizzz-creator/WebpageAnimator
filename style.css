@@ -80,7 +80,7 @@ body {
 .name {
     font-size: 24px;
     font-weight: bold;
-    color: #333;
+    color: #73A0B5;
     margin-bottom: 8px;
     animation: slideInLeft 1s ease-out;
 }
@@ -131,7 +131,7 @@ body {
 
 .btn-4 {
     background: #C9C9D3;
-    color: #73A0B5;
+    color: #333;
     animation-delay: 0.4s;
 }
 
