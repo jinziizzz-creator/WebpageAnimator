@@ -42,8 +42,8 @@ body {
 }
 
 .picture-placeholder {
-    width: 140px;
-    height: 140px;
+    width: 160px;
+    height: 160px;
     border-radius: 15px;
     border: 3px solid #333;
     display: flex;
@@ -131,7 +131,7 @@ body {
 
 .btn-4 {
     background: #C9C9D3;
-    color: #333;
+    color: #73A0B5;
     animation-delay: 0.4s;
 }
 
