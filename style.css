@@ -20,16 +20,17 @@ body {
     animation: fadeIn 1s ease-in-out;
 }
 
-.profile-card {
+.profile-card, .quarter-page {
     background: white;
     border-radius: 20px;
     padding: 30px;
     box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
-    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    transition: transform 0.3s ease, box-shadow 0.3s ease, opacity 0.3s ease;
     border: 3px solid #333;
+    opacity: 1;
 }
 
-.profile-card:hover {
+.profile-card:hover, .quarter-page:hover {
     transform: translateY(-5px);
     box-shadow: 0 15px 40px rgba(0, 0, 0, 0.15);
 }
