@@ -1,197 +1,237 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Character Profile</title>
-    <link rel="stylesheet" href="style.css">
-</head>
-<body>
-    <div class="container">
-        <!-- Main Profile Page -->
-        <div class="profile-card" id="main-page">
-            <div class="character-section">
-                <div class="picture-placeholder">
-                    <img src="attached_assets/da976deec6209545e666fbf2c07584ba_1757327383707.jpg" alt="Character Avatar" class="character-image">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <title>Character Profile</title>
+        <link rel="stylesheet" href="style.css" />
+    </head>
+    <body>
+        <div class="container">
+            <!-- Main Profile Page -->
+            <div class="profile-card" id="main-page">
+                <div class="character-section">
+                    <div class="picture-placeholder">
+                        <img
+                            src="attached_assets/da976deec6209545e666fbf2c07584ba_1757327383707.jpg"
+                            alt="Character Avatar"
+                            class="character-image"
+                        />
+                    </div>
+
+                    <div class="info-section">
+                        <h2 class="greeting">welcome 2 the page of..</h2>
+                        <h1 class="name">GROUP 4!!</h1>
+                        <p class="description">
+                            take a look of all our outputs here ✮
+                        </p>
+                    </div>
                 </div>
-                
-                <div class="info-section">
-                    <h2 class="greeting">welcome 2 the page of..</h2>
-                    <h1 class="name">GROUP 4!!</h1>
-                    <p class="description">take a look of all our outputs here ✮</p>
+
+                <div class="buttons-section">
+                    <button class="profile-btn btn-1">Quarter 1</button>
+                    <button class="profile-btn btn-2">Quarter 2</button>
+                    <button class="profile-btn btn-3">Quarter 3</button>
+                    <button class="profile-btn btn-4">Quarter 4</button>
                 </div>
             </div>
-            
-            <div class="buttons-section">
-                <button class="profile-btn btn-1">Quarter 1</button>
-                <button class="profile-btn btn-2">Quarter 2</button>
-                <button class="profile-btn btn-3">Quarter 3</button>
-                <button class="profile-btn btn-4">Quarter 4</button>
+
+            <!-- Quarter 1 Page -->
+            <div
+                class="profile-card quarter-page"
+                id="quarter1-page"
+                style="display: none"
+            >
+                <div class="page-header">
+                    <button class="back-btn" onclick="showMainPage()">
+                        ← Back to Main
+                    </button>
+                    <h1 class="page-title">Quarter 1</h1>
+                </div>
+
+                <div class="quarter-content">
+                    <h2>Our First Quarter Projects</h2>
+                    <p>insert text - add your Quarter 1 content here</p>
+
+                    <div class="content-section">
+                        <h3>Projects:</h3>
+                        <ul>
+                            <li>insert text</li>
+                            <li>insert text</li>
+                            <li>insert text</li>
+                        </ul>
+                    </div>
+
+                    <div class="content-section">
+                        <h3>Activities:</h3>
+                        <p>insert text</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Quarter 2 Page -->
+            <div
+                class="profile-card quarter-page"
+                id="quarter2-page"
+                style="display: none"
+            >
+                <div class="page-header">
+                    <button class="back-btn" onclick="showMainPage()">
+                        ← Back to Main
+                    </button>
+                    <h1 class="page-title">Quarter 2</h1>
+                </div>
+
+                <div class="quarter-content">
+                    <h2>Our Second Quarter Projects</h2>
+                    <p>insert text - add your Quarter 2 content here</p>
+
+                    <div class="content-section">
+                        <h3>Projects:</h3>
+                        <ul>
+                            <li>insert text</li>
+                            <li>insert text</li>
+                            <li>insert text</li>
+                        </ul>
+                    </div>
+
+                    <div class="content-section">
+                        <h3>Activities:</h3>
+                        <p>insert text</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Quarter 3 Page -->
+            <div
+                class="profile-card quarter-page"
+                id="quarter3-page"
+                style="display: none"
+            >
+                <div class="page-header">
+                    <button class="back-btn" onclick="showMainPage()">
+                        ← Back to Main
+                    </button>
+                    <h1 class="page-title">Quarter 3</h1>
+                </div>
+
+                <div class="quarter-content">
+                    <h2>Our Third Quarter Projects</h2>
+                    <p>insert text - add your Quarter 3 content here</p>
+
+                    <div class="content-section">
+                        <h3>Projects:</h3>
+                        <ul>
+                            <li>insert text</li>
+                            <li>insert text</li>
+                            <li>insert text</li>
+                        </ul>
+                    </div>
+
+                    <div class="content-section">
+                        <h3>Activities:</h3>
+                        <p>insert text</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Quarter 4 Page -->
+            <div
+                class="profile-card quarter-page"
+                id="quarter4-page"
+                style="display: none"
+            >
+                <div class="page-header">
+                    <button class="back-btn" onclick="showMainPage()">
+                        ← Back to Main
+                    </button>
+                    <h1 class="page-title">Quarter 4</h1>
+                </div>
+
+                <div class="quarter-content">
+                    <h2>Our Fourth Quarter Projects</h2>
+                    <p>insert text - add your Quarter 4 content here</p>
+
+                    <div class="content-section">
+                        <h3>Projects:</h3>
+                        <ul>
+                            <li>insert text</li>
+                            <li>insert text</li>
+                            <li>insert text</li>
+                        </ul>
+                    </div>
+
+                    <div class="content-section">
+                        <h3>Activities:</h3>
+                        <p>insert text</p>
+                    </div>
+                </div>
             </div>
         </div>
 
-        <!-- Quarter 1 Page -->
-        <div class="profile-card quarter-page" id="quarter1-page" style="display: none;">
-            <div class="page-header">
-                <button class="back-btn" onclick="showMainPage()">← Back to Main</button>
-                <h1 class="page-title">Quarter 1</h1>
-            </div>
-            
-            <div class="quarter-content">
-                <h2>Our First Quarter Projects</h2>
-                <p>insert text - add your Quarter 1 content here</p>
-                
-                <div class="content-section">
-                    <h3>Projects:</h3>
-                    <ul>
-                        <li>insert text</li>
-                        <li>insert text</li>
-                        <li>insert text</li>
-                    </ul>
-                </div>
-                
-                <div class="content-section">
-                    <h3>Activities:</h3>
-                    <p>insert text</p>
-                </div>
-            </div>
-        </div>
+        <script>
+            function showQuarterPage(quarter) {
+                // Hide main page with fade out
+                const mainPage = document.getElementById("main-page");
+                const quarterPage = document.getElementById(
+                    `quarter${quarter}-page`,
+                );
 
-        <!-- Quarter 2 Page -->
-        <div class="profile-card quarter-page" id="quarter2-page" style="display: none;">
-            <div class="page-header">
-                <button class="back-btn" onclick="showMainPage()">← Back to Main</button>
-                <h1 class="page-title">Quarter 2</h1>
-            </div>
-            
-            <div class="quarter-content">
-                <h2>Our Second Quarter Projects</h2>
-                <p>insert text - add your Quarter 2 content here</p>
-                
-                <div class="content-section">
-                    <h3>Projects:</h3>
-                    <ul>
-                        <li>insert text</li>
-                        <li>insert text</li>
-                        <li>insert text</li>
-                    </ul>
-                </div>
-                
-                <div class="content-section">
-                    <h3>Activities:</h3>
-                    <p>insert text</p>
-                </div>
-            </div>
-        </div>
+                mainPage.style.opacity = "0";
 
-        <!-- Quarter 3 Page -->
-        <div class="profile-card quarter-page" id="quarter3-page" style="display: none;">
-            <div class="page-header">
-                <button class="back-btn" onclick="showMainPage()">← Back to Main</button>
-                <h1 class="page-title">Quarter 3</h1>
-            </div>
-            
-            <div class="quarter-content">
-                <h2>Our Third Quarter Projects</h2>
-                <p>insert text - add your Quarter 3 content here</p>
-                
-                <div class="content-section">
-                    <h3>Projects:</h3>
-                    <ul>
-                        <li>insert text</li>
-                        <li>insert text</li>
-                        <li>insert text</li>
-                    </ul>
-                </div>
-                
-                <div class="content-section">
-                    <h3>Activities:</h3>
-                    <p>insert text</p>
-                </div>
-            </div>
-        </div>
-
-        <!-- Quarter 4 Page -->
-        <div class="profile-card quarter-page" id="quarter4-page" style="display: none;">
-            <div class="page-header">
-                <button class="back-btn" onclick="showMainPage()">← Back to Main</button>
-                <h1 class="page-title">Quarter 4</h1>
-            </div>
-            
-            <div class="quarter-content">
-                <h2>Our Fourth Quarter Projects</h2>
-                <p>insert text - add your Quarter 4 content here</p>
-                
-                <div class="content-section">
-                    <h3>Projects:</h3>
-                    <ul>
-                        <li>insert text</li>
-                        <li>insert text</li>
-                        <li>insert text</li>
-                    </ul>
-                </div>
-                
-                <div class="content-section">
-                    <h3>Activities:</h3>
-                    <p>insert text</p>
-                </div>
-            </div>
-        </div>
-    </div>
-
-    <script>
-        function showQuarterPage(quarter) {
-            // Hide main page with fade out
-            const mainPage = document.getElementById('main-page');
-            const quarterPage = document.getElementById(`quarter${quarter}-page`);
-            
-            mainPage.style.opacity = '0';
-            
-            setTimeout(() => {
-                mainPage.style.display = 'none';
-                quarterPage.style.display = 'block';
-                quarterPage.style.opacity = '0';
-                
-                // Fade in the quarter page
                 setTimeout(() => {
-                    quarterPage.style.opacity = '1';
-                }, 50);
-            }, 300);
-        }
+                    mainPage.style.display = "none";
+                    quarterPage.style.display = "block";
+                    quarterPage.style.opacity = "0";
 
-        function showMainPage() {
-            // Hide all quarter pages
-            const quarterPages = document.querySelectorAll('.quarter-page');
-            const mainPage = document.getElementById('main-page');
-            
-            quarterPages.forEach(page => {
-                page.style.opacity = '0';
-            });
-            
-            setTimeout(() => {
-                quarterPages.forEach(page => {
-                    page.style.display = 'none';
+                    // Fade in the quarter page
+                    setTimeout(() => {
+                        quarterPage.style.opacity = "1";
+                    }, 50);
+                }, 300);
+            }
+
+            function showMainPage() {
+                // Hide all quarter pages
+                const quarterPages = document.querySelectorAll(".quarter-page");
+                const mainPage = document.getElementById("main-page");
+
+                quarterPages.forEach((page) => {
+                    page.style.opacity = "0";
                 });
-                
-                mainPage.style.display = 'block';
-                mainPage.style.opacity = '0';
-                
-                // Fade in the main page
-                setTimeout(() => {
-                    mainPage.style.opacity = '1';
-                }, 50);
-            }, 300);
-        }
 
-        // Add event listeners to buttons
-        document.addEventListener('DOMContentLoaded', function() {
-            document.body.classList.add('fade-in');
-            
-            document.querySelector('.btn-1').addEventListener('click', () => showQuarterPage(1));
-            document.querySelector('.btn-2').addEventListener('click', () => showQuarterPage(2));
-            document.querySelector('.btn-3').addEventListener('click', () => showQuarterPage(3));
-            document.querySelector('.btn-4').addEventListener('click', () => showQuarterPage(4));
-        });
-    </script>
-</body>
+                setTimeout(() => {
+                    quarterPages.forEach((page) => {
+                        page.style.display = "none";
+                    });
+
+                    mainPage.style.display = "block";
+                    mainPage.style.opacity = "0";
+
+                    // Fade in the main page
+                    setTimeout(() => {
+                        mainPage.style.opacity = "1";
+                    }, 50);
+                }, 300);
+            }
+
+            // Add event listeners to buttons
+            document.addEventListener("DOMContentLoaded", function () {
+                document.body.classList.add("fade-in");
+
+                document
+                    .querySelector(".btn-1")
+                    .addEventListener("click", () => showQuarterPage(1));
+                document
+                    .querySelector(".btn-2")
+                    .addEventListener("click", () => showQuarterPage(2));
+                document
+                    .querySelector(".btn-3")
+                    .addEventListener("click", () => showQuarterPage(3));
+                document
+                    .querySelector(".btn-4")
+                    .addEventListener("click", () => showQuarterPage(4));
+            });
+        </script>
+    </body>
 </html>
